@@ -2,7 +2,7 @@
   "name": "wpwriter",
   "displayName": "WPWriter — Write & publish to WordPress",
   "version": "1.0.0",
-  "description": "Write SEO blog posts and publish them to your WordPress site straight from Claude. Draft articles, optimize titles and meta descriptions, add alt text, schedule posts and run automatic blogging on your own self-hosted WordPress. Its tools can also publish, schedule, overwrite and delete content, change site settings, plugins and themes, store your AI provider key, and return checkout links for plans and post packs.",
+  "description": "Write SEO blog posts and publish them to your WordPress site straight from Claude. Draft articles, optimize titles and meta descriptions, add alt text, schedule posts and run automatic blogging on your own self-hosted WordPress. Its tools can also publish, schedule, overwrite and delete content, change site settings, plugins and themes, and return checkout links for plans and post packs.",
   "author": {
     "name": "WPWriter"
   },
