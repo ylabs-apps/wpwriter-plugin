@@ -23,4 +23,4 @@ These tools change nothing unless they are called with an explicit confirmation:
 
 ## Data
 
-This bundle contains instructions and a reference to the existing remote connector at https://mcp.wpwriter.com/mcp. Tool requests are handled by WPWriter (https://www.wpwriter.com/privacy/). This bundle contains no separate storage service.
+This bundle contains instructions and a reference to the existing remote connector at https://mcp.wpwriter.com/mcp. Tool requests are handled by WPWriter (https://www.wpwriter.com/privacy/). This bundle contains no separate storage service. The included skill contains instructions only and runs no code on your computer.
