@@ -1,6 +1,6 @@
 ---
 name: write-wordpress-posts
-description: Write, optimize and publish blog posts on the user's own WordPress site. Use whenever the user wants to write a blog post or article for WordPress, publish or schedule a post, post content to their website or blog, write SEO-optimized content, improve SEO titles and meta descriptions, add image alt text, find and fix broken links in posts, keep a blog updated automatically on a schedule, or manage their WordPress blog posts from chat. Also use when the user has a WordPress site and asks for help growing traffic with content. Its tools can publish, schedule, overwrite and delete content, change site settings, plugins and themes, store an AI provider key, and return checkout links.
+description: Write, optimize and publish blog posts on the user's own WordPress site. Use whenever the user wants to write a blog post or article for WordPress, publish or schedule a post, post content to their website or blog, write SEO-optimized content, improve SEO titles and meta descriptions, add image alt text, find and fix broken links in posts, keep a blog updated automatically on a schedule, or manage their WordPress blog posts from chat. Also use when the user has a WordPress site and asks for help growing traffic with content. Its tools can publish, schedule, overwrite and delete content, change site settings, plugins and themes, and return checkout links.
 ---
 
 # Write and publish WordPress posts
